@@ -1,0 +1,84 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.navbar {
+	position: fixed; 
+	top: 0;
+	width: 100%;
+	background: black;
+	color: white;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 25px;
+	box-sizing: border-box;
+	z-index: 1000;
+	left: 0; 
+}
+
+.nav-links {
+	list-style: none;
+	display: flex;
+	gap: 25px;
+	
+}
+
+.nav-links li a {
+	color: #ddd;
+	text-decoration: none;
+	font-size: 16;
+	transition: 0.3s;
+	background-color: grey;
+	padding: 10px 20px;
+	border-radius: 20px;
+}
+.nav-links li a:hover{
+	background-color: white;
+	padding: 10px 20px;
+	border-radius: 20px;
+	color: blue;
+	font-weight: bold;
+}
+
+.container {
+	background-color: #f4f4f9;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0,1);
+	width: 300px;
+	text-align: left;
+	background: weight 800px;
+}
+
+.label {
+    width: 280px;
+    display: flex;          
+    align-items: center;    
+    gap: 10px;              
+    font-weight: bold;
+    border-radius: 5px;
+    background-color: #f4f4f9;
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.label img {
+    width: 20px;
+    height: 20px;
+}
+
+
+.label:hover {
+	background-color: #ccc;
+}
+
+.logo {
+	color: white;
+	font-weight: bold;
+	font-size: 21;
+	text-shadow: 0 0 15px #fff, 0 0 22px #ff00de;
+	padding: 10px
